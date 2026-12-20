@@ -1,8 +1,8 @@
 # Rebuild in Modules
 
-[![Rebuild in Modules](guia/assets/banner-en.jpg)](https://inematds.github.io/refaz-por-modulos/guia/en/)
+[![Rebuild in Modules](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-refaz-por-modulos/guia/en/)
 
-[User guide](https://inematds.github.io/refaz-por-modulos/guia/en/) · [Português](README.md) · [English](README.en.md) · [Español](README.es.md)
+[User guide](https://linnoff88-dev.github.io/arckhe-refaz-por-modulos/guia/en/) · [Português](README.md) · [English](README.en.md) · [Español](README.es.md)
 
 **Three views are available.** The guide lays out the learning path, [PLAYBOOK.en.md](PLAYBOOK.en.md) provides the manual, and this repository contains the runnable kit.
 
@@ -62,6 +62,6 @@ IDs must be 1 to 64 characters long. They start with an ASCII letter or digit an
 
 To reproduce the intentional failure, ask for task names and use `--formato linha`. Run `./ensaio-demo exemplos/demo.yaml --registro exemplos/falha.yaml`. The output shows one failure and two pending steps.
 
-For a rehearsal with voice interaction, see [teste-voz-sozinho](https://inematds.github.io/teste-voz-sozinho/guia/).
+For a rehearsal with voice interaction, see [teste-voz-sozinho](https://linnoff88-dev.github.io/arckhe-refaz-por-modulos/guia/).
 
 Format documentation is available for [Git ls-tree](https://git-scm.com/docs/git-ls-tree), [PyYAML](https://pyyaml.org/wiki/PyYAMLDocumentation), and the [MIT License](https://opensource.org/license/mit).

@@ -22,7 +22,7 @@ There are two ways to set up the kit in your workspace. In Path A, you download 
 From an empty workspace, clone the kit and enter it:
 
 ```bash
-git clone https://github.com/inematds/refaz-por-modulos.git
+git clone https://github.com/linnoff88-dev/arckhe-refaz-por-modulos.git
 cd refaz-por-modulos
 ```
 
@@ -127,7 +127,7 @@ PyYAML>=6.0,<7
 ```text
 MIT License
 
-Copyright (c) 2026 inematds
+Copyright (c) 2026 linnoff88-dev
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -148,7 +148,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-All three notices (`LICENSE`, `amostras/linha/LICENSE`, and `amostras/quadro/LICENSE`) are identical. Each is 1065 bytes and lists the MIT license, the year 2026, and inematds as the copyright holder. Save the block once and copy it to both sample folders.
+All three notices (`LICENSE`, `amostras/linha/LICENSE`, and `amostras/quadro/LICENSE`) are identical. Each is 1065 bytes and lists the MIT license, the year 2026, and linnoff88-dev as the copyright holder. Save the block once and copy it to both sample folders.
 
 ```bash
 cp LICENSE amostras/linha/LICENSE
@@ -386,8 +386,8 @@ def git(pasta, *args):
     try:
         return subprocess.run(
             ["git", "--no-pager", "-c", "core.hooksPath=/dev/null",
-             "-c", "core.fsmonitor=false", "-c", "user.name=inematds",
-             "-c", "user.email=inematds@gmail.com", *args],
+             "-c", "core.fsmonitor=false", "-c", "user.name=linnoff88-dev",
+             "-c", "user.email=linnoff88-dev@gmail.com", *args],
             cwd=pasta, env=ambiente, stdin=subprocess.DEVNULL,
             capture_output=True, check=True, timeout=30).stdout
     except (subprocess.SubprocessError, OSError) as erro:
@@ -594,7 +594,7 @@ if __name__ == "__main__":
 
 #### [`README.md`](README.md) (excerpt)
 
-Step 2 reads the public demo at the beginning of `README.md`, up to the heading "O processo, do início ao fim". In Path B, save the excerpt below as `README.md`. The full file is available at [README.md](https://github.com/inematds/refaz-por-modulos/blob/main/README.md).
+Step 2 reads the public demo at the beginning of `README.md`, up to the heading "O processo, do início ao fim". In Path B, save the excerpt below as `README.md`. The full file is available at [README.md](https://github.com/linnoff88-dev/arckhe-refaz-por-modulos/blob/main/README.md).
 
 ````markdown
 # Refaz por módulos
@@ -620,7 +620,7 @@ Esta é a demonstração pública de referência do exercício. A saída acima m
 
 #### [`test_kit.py`](test_kit.py) (excerpt)
 
-The full suite has 12 test cases and is available at [test_kit.py](https://github.com/inematds/refaz-por-modulos/blob/main/test_kit.py). In Path A, the clone already contains it. In Path B, save the full file from the link or save the excerpt below as `test_kit.py`. The excerpt runs on its own and includes three representative cases covering repeated repository setup, both outputs and an invalid input, and OK, failed, and partial records.
+The full suite has 12 test cases and is available at [test_kit.py](https://github.com/linnoff88-dev/arckhe-refaz-por-modulos/blob/main/test_kit.py). In Path A, the clone already contains it. In Path B, save the full file from the link or save the excerpt below as `test_kit.py`. The excerpt runs on its own and includes three representative cases covering repeated repository setup, both outputs and an invalid input, and OK, failed, and partial records.
 
 ```python
 import runpy

@@ -78,8 +78,8 @@ def git(pasta, *args):
     try:
         return subprocess.run(
             ["git", "--no-pager", "-c", "core.hooksPath=/dev/null",
-             "-c", "core.fsmonitor=false", "-c", "user.name=inematds",
-             "-c", "user.email=inematds@gmail.com", *args],
+             "-c", "core.fsmonitor=false", "-c", "user.name=linnoff88-dev",
+             "-c", "user.email=linnoff88-dev@gmail.com", *args],
             cwd=pasta, env=ambiente, stdin=subprocess.DEVNULL,
             capture_output=True, check=True, timeout=30).stdout
     except (subprocess.SubprocessError, OSError) as erro:

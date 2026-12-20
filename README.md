@@ -1,8 +1,8 @@
 # Refaz por módulos
 
-[![Refaz por módulos](guia/assets/banner.jpg)](https://inematds.github.io/refaz-por-modulos/guia/)
+[![Refaz por módulos](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-refaz-por-modulos/guia/)
 
-[Guia de uso](https://inematds.github.io/refaz-por-modulos/guia/) · [English](README.en.md) · [Español](README.es.md)
+[Guia de uso](https://linnoff88-dev.github.io/arckhe-refaz-por-modulos/guia/) · [English](README.en.md) · [Español](README.es.md)
 
 **Três visões disponíveis.** A trilha está no guia, o manual em [PLAYBOOK.md](PLAYBOOK.md) e o kit executável neste repositório.
 
@@ -62,6 +62,6 @@ Os IDs têm de 1 a 64 caracteres. Começam com letra ASCII ou dígito e aceitam 
 
 Para reproduzir a falha intencional, peça nomes e use `--formato linha`. Consulte `./ensaio-demo exemplos/demo.yaml --registro exemplos/falha.yaml`. A saída mostra uma falha e duas pendências.
 
-Ensaio com interação por voz: [teste-voz-sozinho](https://inematds.github.io/teste-voz-sozinho/guia/).
+Ensaio com interação por voz: [teste-voz-sozinho](https://linnoff88-dev.github.io/arckhe-refaz-por-modulos/guia/).
 
 Documentação dos formatos: [Git ls-tree](https://git-scm.com/docs/git-ls-tree), [PyYAML](https://pyyaml.org/wiki/PyYAMLDocumentation) e [Licença MIT](https://opensource.org/license/mit).

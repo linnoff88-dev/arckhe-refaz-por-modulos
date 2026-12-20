@@ -22,7 +22,7 @@ Hay dos rutas para tener el kit en la carpeta de trabajo. En la ruta A, descarga
 Empieza en una carpeta de trabajo vacía. Descarga el kit y entra en la copia.
 
 ```bash
-git clone https://github.com/inematds/refaz-por-modulos.git
+git clone https://github.com/linnoff88-dev/arckhe-refaz-por-modulos.git
 cd refaz-por-modulos
 ```
 
@@ -127,7 +127,7 @@ PyYAML>=6.0,<7
 ```text
 MIT License
 
-Copyright (c) 2026 inematds
+Copyright (c) 2026 linnoff88-dev
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -148,7 +148,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-Los tres avisos (`LICENSE`, `amostras/linha/LICENSE` y `amostras/quadro/LICENSE`) son idénticos y tienen 1065 bytes cada uno. Indican la licencia MIT, el año 2026 y el titular inematds. Guarda el bloque una vez y cópialo en las dos muestras.
+Los tres avisos (`LICENSE`, `amostras/linha/LICENSE` y `amostras/quadro/LICENSE`) son idénticos y tienen 1065 bytes cada uno. Indican la licencia MIT, el año 2026 y el titular linnoff88-dev. Guarda el bloque una vez y cópialo en las dos muestras.
 
 ```bash
 cp LICENSE amostras/linha/LICENSE
@@ -386,8 +386,8 @@ def git(pasta, *args):
     try:
         return subprocess.run(
             ["git", "--no-pager", "-c", "core.hooksPath=/dev/null",
-             "-c", "core.fsmonitor=false", "-c", "user.name=inematds",
-             "-c", "user.email=inematds@gmail.com", *args],
+             "-c", "core.fsmonitor=false", "-c", "user.name=linnoff88-dev",
+             "-c", "user.email=linnoff88-dev@gmail.com", *args],
             cwd=pasta, env=ambiente, stdin=subprocess.DEVNULL,
             capture_output=True, check=True, timeout=30).stdout
     except (subprocess.SubprocessError, OSError) as erro:
@@ -594,7 +594,7 @@ if __name__ == "__main__":
 
 #### [`README.md`](README.md) (fragmento)
 
-El paso 2 lee la demostración pública al inicio de `README.md`, hasta el título "O processo, do início ao fim". En la ruta B, guarda el fragmento de abajo como `README.md`. El archivo completo está en [README.md](https://github.com/inematds/refaz-por-modulos/blob/main/README.md).
+El paso 2 lee la demostración pública al inicio de `README.md`, hasta el título "O processo, do início ao fim". En la ruta B, guarda el fragmento de abajo como `README.md`. El archivo completo está en [README.md](https://github.com/linnoff88-dev/arckhe-refaz-por-modulos/blob/main/README.md).
 
 ````markdown
 # Refaz por módulos
@@ -620,7 +620,7 @@ Esta é a demonstração pública de referência do exercício. A saída acima m
 
 #### [`test_kit.py`](test_kit.py) (fragmento)
 
-La suite completa tiene 12 casos y está en [test_kit.py](https://github.com/inematds/refaz-por-modulos/blob/main/test_kit.py). En la ruta A, ya viene en la copia clonada. En la ruta B, guarda el archivo completo desde el enlace o guarda el fragmento de abajo como `test_kit.py`. El fragmento se ejecuta por sí solo e incluye tres casos representativos. Prueba la materialización repetida, las dos salidas con una entrada inválida y los registros correctos, con fallo y parciales.
+La suite completa tiene 12 casos y está en [test_kit.py](https://github.com/linnoff88-dev/arckhe-refaz-por-modulos/blob/main/test_kit.py). En la ruta A, ya viene en la copia clonada. En la ruta B, guarda el archivo completo desde el enlace o guarda el fragmento de abajo como `test_kit.py`. El fragmento se ejecuta por sí solo e incluye tres casos representativos. Prueba la materialización repetida, las dos salidas con una entrada inválida y los registros correctos, con fallo y parciales.
 
 ```python
 import runpy
